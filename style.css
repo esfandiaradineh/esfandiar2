@@ -1,0 +1,9 @@
+h1 {
+  text-align: center
+}
+body {
+  font-family: system-ui;
+  background: #f06d06;
+  color: black;
+  text-align: justified;
+}
